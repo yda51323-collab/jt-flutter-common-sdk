@@ -1,0 +1,11 @@
+name: jt_flutter_common
+description: JT-Flutter-Common base library for JT driver and courier apps
+version: 3.7.2
+publish_to: none
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+dependencies:
+  dio: ^5.4.0
+  shared_preferences: ^2.2.2
+  device_info_plus: ^9.1.1
